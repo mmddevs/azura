@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "azura-web",
+      "runtimeExecutable": "flutter",
+      "runtimeArgs": ["run", "-d", "web-server", "--profile", "--web-port", "5317", "--web-hostname", "localhost"],
+      "port": 5317
+    }
+  ]
+}

@@ -46,4 +46,3 @@ A **next-generation mobile banking and smart wallet application** crafted with F
   <img src="assets/Preview-img/view-5.png" width="380" alt="Azura Preview 5" />
   <img src="assets/Preview-img/view-6.png" width="380" alt="Azura Preview 6" />
 </p>
-# azura
